@@ -1,0 +1,11 @@
+bin/
+obj/
+testdata/
+*.user
+*.pfx
+*.p12
+*.cer
+*.crt
+.vs/
+*.eccpdf
+*.salt
