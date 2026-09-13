@@ -1,3 +1,6 @@
+**Developed with [Cursor AI](https://cursor.com)**
+
+[![Developed with Cursor AI](https://img.shields.io/badge/developed%20with-Cursor%20AI-000000)](https://cursor.com)
 # PdfEncCertificate
 
 Encrypt an existing PDF with **Adobe certificate security** (`Adobe.PubSec`) so it can be opened in **Adobe Acrobat Reader** using a Windows Digital ID (certificate private key).
